@@ -1,5 +1,10 @@
 version: 1
-environment: {}
+environment:
+  packages: [python-3.13]
 checks:
   hello:
     cmd: echo "Chainguard security check is running"
+
+  secret-scan:
+    script: |
+      python3 scripts/secret_scanner.py
